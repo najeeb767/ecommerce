@@ -1,0 +1,153 @@
+/* 🌌 Global Styles */
+body {
+  background: linear-gradient(135deg, #0d1b2a, #1b263b);
+  color: #e0e0e0;
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+/* 🌙 Dark Mode */
+body.dark-mode {
+  background: linear-gradient(135deg, #000000, #14213d);
+  color: #f8f9fa;
+}
+
+/* 🧭 Navbar */
+.navbar {
+  background: rgba(255, 255, 255, 0.1) !important;
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  transition: all 0.3s ease;
+}
+
+body.dark-mode .navbar {
+  background: rgba(30, 30, 30, 0.6) !important;
+}
+
+.navbar-brand {
+  font-weight: 700;
+  font-size: 1.4rem;
+  color: #ffb703 !important;
+  letter-spacing: 1px;
+}
+
+.navbar input {
+  background: rgba(255, 255, 255, 0.15);
+  border: none;
+  color: #fff;
+  transition: all 0.3s ease;
+}
+.navbar input::placeholder {
+  color: #ccc;
+}
+.navbar input:focus {
+  background: rgba(255, 255, 255, 0.25);
+  outline: none;
+}
+
+/* 🌟 Buttons */
+.btn {
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.btn-primary {
+  background: #ffb703;
+  color: #0d1b2a;
+  border: none;
+}
+.btn-primary:hover {
+  background: #ffd166;
+  transform: scale(1.07);
+  box-shadow: 0 0 12px rgba(255, 183, 3, 0.6);
+}
+
+.btn-outline-secondary {
+  border-color: #ffb703;
+  color: #ffb703;
+}
+.btn-outline-secondary:hover {
+  background: #ffb703;
+  color: #0d1b2a;
+}
+
+/* 🛍️ Product Cards */
+.card {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  overflow: hidden;
+}
+
+.card:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 8px 25px rgba(255, 183, 3, 0.2);
+}
+
+.card img {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.card-title {
+  font-size: 1rem;
+  color: #ffb703;
+  font-weight: 600;
+  min-height: 50px;
+}
+
+.card-text {
+  color: #ffffff;
+  font-size: 1rem;
+}
+
+/* 📦 Cart & Checkout Items */
+#cartItems .d-flex,
+#checkoutItems p {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  padding: 12px;
+  margin-bottom: 10px;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+#cartItems .d-flex:hover,
+#checkoutItems p:hover {
+  background: rgba(255, 183, 3, 0.15);
+  transform: translateY(-4px);
+}
+
+/* 💰 Range Slider */
+input[type="range"] {
+  accent-color: #ffb703;
+}
+
+/* 💬 Labels & Headings */
+label.form-label {
+  color: #ffb703;
+  font-weight: 600;
+}
+h2, h3 {
+  color: #ffb703;
+  font-weight: 600;
+}
+
+/* 💫 Animations */
+button:hover,
+.btn:hover {
+  transition: all 0.3s ease;
+}
+
+#priceRange {
+  width: 100%;
+}
+
+/* 📱 Responsive */
+@media (max-width: 768px) {
+  .card img {
+    height: 200px !important;
+  }
+}
